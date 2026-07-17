@@ -12,7 +12,7 @@
 
 ## Overview
 
-**Live Project Repository:** [[ ai-auto-analyzer ](https://github.com/Hamzah-20/ai-auto-analyzer)]
+**Live Project Repository:** [ universal-prediction-system ](https://github.com/Hamzah-20/universal-prediction-system)
 
 Universal Prediction System is a full-stack machine learning platform that automatically detects your data type and applies the appropriate prediction model. Whether you're forecasting sales, classifying customer behavior, or predicting numerical values — this system handles it all.
 
@@ -179,7 +179,7 @@ universal-prediction-system/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/universal-prediction-system.git
+git clone https://github.com/Hamzah-20/universal-prediction-system.git
 cd universal-prediction-system
 ```
 
@@ -415,7 +415,7 @@ Note: To ensure stable performance on the free hosting tier, it is recommended t
 
 ## Author
 
-**Your Name**
+**Hamzah Al-Basyouni**
 
 AI & Machine Learning Engineer  
 Focused on Applied AI, Predictive Analytics, and Intelligent Systems
@@ -432,38 +432,10 @@ MIT License - feel free to use for educational, research, and commercial purpose
 
 ---
 
-## Acknowledgments
-
-- Scikit-learn team for excellent ML tools
-- StatsModels for time series capabilities
-- Flask community for web framework
-- Bootstrap for responsive design
-
----
-
-## Support
-
-For issues, feature requests, or contributions:
-1. Open an issue on GitHub
-2. Submit a pull request
-3. Contact the maintainer directly
-
----
-
-## Version History
-
-- **v1.0.0** (2024) — Initial release
-  - Automatic model detection
-  - Time series, classification, regression support
-  - Batch predictions
-  - Interactive visualizations
-
----
-
 ##  Star the Project
 
 If you find this useful, please star the repository on GitHub!
 
 ```bash
-https://github.com/Hamzah-20/ai-auto-analyzer
+https://github.com/Hamzah-20/universal-prediction-system
 ```
